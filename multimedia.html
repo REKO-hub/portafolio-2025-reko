@@ -1272,6 +1272,7 @@ footer p {
       <div class="category-filters" id="categoryFilters">
         <button class="category-filter active" data-category="all">Todos</button>
         <button class="category-filter" data-category="videos">Videos</button>
+        <button class="category-filter" data-category="ia">IA</button>
         <button class="category-filter" data-category="audio">Audio</button>
         <button class="category-filter" data-category="logos">Logos Animados</button>
       </div>
@@ -1407,6 +1408,18 @@ footer p {
           category: "videos"
         },
         {
+          src: "https://www.youtube.com/embed/4xp4KxL2Rj8",
+          title: "Video corto",
+          description: "Video creado con inteligencia artificial",
+          category: "ia"
+        },
+        {
+          src: "https://www.youtube.com/embed/r0smItjAT5A",
+          title: "Video corto",
+          description: "Video creado con inteligencia artificial",
+          category: "ia"
+        },
+        {
   src: "https://www.youtube.com/embed/dFmxUrP95Ds",
   title: "Gran liquidación Grán Dólar",
   description: "video de publicidad de gran liquidacion",
@@ -1489,6 +1502,7 @@ footer p {
       function getCategoryName(category) {
         const names = {
           'videos': 'Videos',
+          'ia': 'IA',
           'audio': 'Audio',
           'logos': 'Logos Animados'
         };
